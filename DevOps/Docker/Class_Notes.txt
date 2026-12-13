@@ -374,10 +374,10 @@ Day - 25 | 18th Nov. 2026
 		- docker run -it --mount source=pl_vol1,destination=/pl_vol1 ubuntu bash --name=front-end		
 	
 		- docker run -it --mount source=pl_vol1,destination=/pl_vol1 ubuntu bash --name=Appln	
-
+		
+- docker run -d --name=tomcat8withvolumeandport8100 -p 8100:8080 --mount type=bind,source=/var/lib/docker/volumes/tomcat_volume,target=/container_volume tomcat:8.0
 
 Next :::
-
 	- Docker Image Creation 
 	
 		- Docker Commit 
